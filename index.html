@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="WORLDPLATE is a curated dining journal for discovering regional dishes, ingredients, and routes across the globe."
+    >
+    <title>WORLDPLATE</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="WORLDPLATE home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        WORLDPLATE
+      </a>
+      <nav>
+        <a href="#routes">Routes</a>
+        <a href="#field-notes">Field Notes</a>
+        <a href="#join">Join</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="kicker">Eating maps for curious travelers</p>
+          <h1 id="hero-title">Taste the world by plate, market, and neighborhood.</h1>
+          <p>
+            WORLDPLATE turns regional dishes into practical travel routes, pairing
+            food history with places to eat, shop, and learn from local makers.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#routes">Explore routes</a>
+            <a class="button secondary" href="#join">Get the digest</a>
+          </div>
+        </div>
+
+        <div class="plate-map" aria-label="Illustrated plate map of world cuisine regions">
+          <svg viewBox="0 0 560 560" role="img" aria-labelledby="plate-title plate-desc">
+            <title id="plate-title">A stylized plate with route markers</title>
+            <desc id="plate-desc">Curved route lines connect ingredient markers around a large plate.</desc>
+            <circle class="rim" cx="280" cy="280" r="246"></circle>
+            <circle class="well" cx="280" cy="280" r="178"></circle>
+            <path class="route route-one" d="M115 273 C196 168 336 151 452 231"></path>
+            <path class="route route-two" d="M153 377 C250 294 334 311 431 390"></path>
+            <path class="route route-three" d="M198 132 C286 241 341 334 308 456"></path>
+            <g class="pin pin-a"><circle cx="158" cy="252" r="16"></circle><path d="M151 252h14M158 245v14"></path></g>
+            <g class="pin pin-b"><circle cx="408" cy="224" r="19"></circle><path d="M397 224h22"></path></g>
+            <g class="pin pin-c"><circle cx="219" cy="393" r="18"></circle><path d="M211 386l16 16M227 386l-16 16"></path></g>
+            <g class="pin pin-d"><circle cx="347" cy="351" r="15"></circle><path d="M340 351h14M347 344v14"></path></g>
+            <circle class="center-dot" cx="280" cy="280" r="46"></circle>
+          </svg>
+          <div class="plate-label">
+            <span>48</span>
+            curated food routes
+          </div>
+        </div>
+      </section>
+
+      <section id="routes" class="routes" aria-labelledby="routes-title">
+        <div>
+          <p class="kicker">Featured Routes</p>
+          <h2 id="routes-title">Built around real dishes, not vague city lists.</h2>
+        </div>
+        <div class="route-grid">
+          <article>
+            <span>01</span>
+            <h3>Oaxaca Corn Trail</h3>
+            <p>Masa mills, market tlayudas, heirloom maize growers, and late-night chocolate.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>Lisbon by Tin</h3>
+            <p>Conservas counters, salt cod kitchens, port-side bakeries, and family-run taverns.</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>Seoul Fermentation Loop</h3>
+            <p>Kimchi cellars, jang makers, barbecue alleys, and seasonal banchan shops.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="field-notes" class="field-notes" aria-labelledby="notes-title">
+        <div class="note-copy">
+          <p class="kicker">Field Notes</p>
+          <h2 id="notes-title">A research desk for what belongs on the plate.</h2>
+          <p>
+            Each guide traces the path from ingredient to table, with context on
+            seasonality, etiquette, sourcing, and the cooks keeping traditions alive.
+          </p>
+        </div>
+        <dl class="metrics">
+          <div><dt>31</dt><dd>regional markets indexed</dd></div>
+          <div><dt>126</dt><dd>dishes cross-referenced</dd></div>
+          <div><dt>14</dt><dd>new guides in progress</dd></div>
+        </dl>
+      </section>
+
+      <section id="join" class="signup" aria-labelledby="signup-title">
+        <div>
+          <p class="kicker">Monthly Digest</p>
+          <h2 id="signup-title">Get one deeply researched route at a time.</h2>
+        </div>
+        <form id="digest-form" novalidate>
+          <label for="email">Email address</label>
+          <div class="form-row">
+            <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+            <button type="submit">Subscribe</button>
+          </div>
+          <p class="form-message" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>WORLDPLATE</p>
+      <p>Curated food routes for people who travel with appetite and context.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
